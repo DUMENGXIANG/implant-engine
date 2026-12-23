@@ -1,0 +1,15 @@
+# 种植治疗决策树 · Implant Treatment Decision Tree
+
+> 基于种植思维内核 v1.4：从病史到方案先分流三档、再 12 步推演，生成可执行的种植方案，覆盖三档分流、按区位骨增量、先径后长植体选型、多植体排布、动态备洞与负荷决策。
+
+## 在线使用 / Live
+- [在线工具](https://dumengxiang.github.io/implant-engine/)
+
+## 可读文档 / Docs (raw, AI 可直接读取)
+- [README.md](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/README.md): 功能与使用方法
+- [CHANGELOG.md](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/CHANGELOG.md): 版本历史
+- [内核一致性核对说明.md](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/docs/内核一致性核对说明.md): 思维内核一致性核对
+- [源码版 HTML](https://raw.githubusercontent.com/DUMENGXIANG/implant-engine/master/src/种植治疗决策树.html): 可读源码（单文件网页工具）
+
+## 仓库 / Repository
+- https://github.com/DUMENGXIANG/implant-engine
